@@ -3,16 +3,16 @@
   "WorkspaceRootPath": "C:\\Users\\User\\Documents\\Codigos2.0\\MaquinaExpendedora\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{E6F08E14-8FF5-4C78-948F-682626AFE200}|MaquinaExpendedora\\MaquinaExpendedora.csproj|C:\\Users\\User\\Documents\\Codigos2.0\\MaquinaExpendedora\\maquinaexpendedora\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
-      "RelativeMoniker": "D:0:0:{E6F08E14-8FF5-4C78-948F-682626AFE200}|MaquinaExpendedora\\MaquinaExpendedora.csproj|solutionrelative:maquinaexpendedora\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+      "AbsoluteMoniker": "D:0:0:{E6F08E14-8FF5-4C78-948F-682626AFE200}|MaquinaExpendedora\\MaquinaExpendedora.csproj|C:\\Users\\User\\Documents\\Codigos2.0\\MaquinaExpendedora\\maquinaexpendedora\\datos\\ftm_formulario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{E6F08E14-8FF5-4C78-948F-682626AFE200}|MaquinaExpendedora\\MaquinaExpendedora.csproj|solutionrelative:maquinaexpendedora\\datos\\ftm_formulario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{E6F08E14-8FF5-4C78-948F-682626AFE200}|MaquinaExpendedora\\MaquinaExpendedora.csproj|C:\\Users\\User\\Documents\\Codigos2.0\\MaquinaExpendedora\\maquinaexpendedora\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{E6F08E14-8FF5-4C78-948F-682626AFE200}|MaquinaExpendedora\\MaquinaExpendedora.csproj|c:\\users\\user\\documents\\codigos2.0\\maquinaexpendedora\\maquinaexpendedora\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{E6F08E14-8FF5-4C78-948F-682626AFE200}|MaquinaExpendedora\\MaquinaExpendedora.csproj|solutionrelative:maquinaexpendedora\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{E6F08E14-8FF5-4C78-948F-682626AFE200}|MaquinaExpendedora\\MaquinaExpendedora.csproj|c:\\users\\user\\documents\\codigos2.0\\maquinaexpendedora\\maquinaexpendedora\\datos\\ftm_formulario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
-      "RelativeMoniker": "D:0:0:{E6F08E14-8FF5-4C78-948F-682626AFE200}|MaquinaExpendedora\\MaquinaExpendedora.csproj|solutionrelative:maquinaexpendedora\\datos\\ftm_formulario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+      "AbsoluteMoniker": "D:0:0:{E6F08E14-8FF5-4C78-948F-682626AFE200}|MaquinaExpendedora\\MaquinaExpendedora.csproj|C:\\Users\\User\\Documents\\Codigos2.0\\MaquinaExpendedora\\maquinaexpendedora\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{E6F08E14-8FF5-4C78-948F-682626AFE200}|MaquinaExpendedora\\MaquinaExpendedora.csproj|solutionrelative:maquinaexpendedora\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
     },
     {
       "AbsoluteMoniker": "D:0:0:{E6F08E14-8FF5-4C78-948F-682626AFE200}|MaquinaExpendedora\\MaquinaExpendedora.csproj|C:\\Users\\User\\Documents\\Codigos2.0\\MaquinaExpendedora\\maquinaexpendedora\\properties\\resources.resx||{81828910-B8B3-4D2B-99A3-067027C180C1}",
@@ -26,7 +26,7 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 5,
+          "SelectedChildIndex": 3,
           "Children": [
             {
               "$type": "Bookmark",
@@ -50,7 +50,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
+              "DocumentIndex": 0,
               "Title": "ftm_Formulario.cs [Dise\u00F1o]",
               "DocumentMoniker": "C:\\Users\\User\\Documents\\Codigos2.0\\MaquinaExpendedora\\MaquinaExpendedora\\Datos\\ftm_Formulario.cs",
               "RelativeDocumentMoniker": "MaquinaExpendedora\\Datos\\ftm_Formulario.cs",
@@ -68,14 +68,14 @@
               "RelativeDocumentMoniker": "MaquinaExpendedora\\Form1.cs",
               "ToolTip": "C:\\Users\\User\\Documents\\Codigos2.0\\MaquinaExpendedora\\MaquinaExpendedora\\Form1.cs",
               "RelativeToolTip": "MaquinaExpendedora\\Form1.cs",
-              "ViewState": "AgIAAD4AAAAAAAAAAAAAAEkAAAArAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-02-18T18:00:50.297Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
+              "DocumentIndex": 2,
               "Title": "Form1.cs [Dise\u00F1o]",
               "DocumentMoniker": "C:\\Users\\User\\Documents\\Codigos2.0\\MaquinaExpendedora\\MaquinaExpendedora\\Form1.cs",
               "RelativeDocumentMoniker": "MaquinaExpendedora\\Form1.cs",

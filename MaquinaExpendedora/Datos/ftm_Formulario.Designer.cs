@@ -36,6 +36,9 @@
             this.txt_Codigo = new System.Windows.Forms.TextBox();
             this.txt_Precio = new System.Windows.Forms.TextBox();
             this.txt_Cantidad = new System.Windows.Forms.TextBox();
+            this.dataGridView1 = new System.Windows.Forms.DataGridView();
+            this.btn_UpdateProduct = new System.Windows.Forms.Button();
+            ((System.ComponentModel.ISupportInitialize)(this.dataGridView1)).BeginInit();
             this.SuspendLayout();
             // 
             // lbl_Producto
@@ -106,11 +109,32 @@
             this.txt_Cantidad.Size = new System.Drawing.Size(249, 26);
             this.txt_Cantidad.TabIndex = 7;
             // 
+            // dataGridView1
+            // 
+            this.dataGridView1.ColumnHeadersHeightSizeMode = System.Windows.Forms.DataGridViewColumnHeadersHeightSizeMode.AutoSize;
+            this.dataGridView1.Location = new System.Drawing.Point(39, 397);
+            this.dataGridView1.Name = "dataGridView1";
+            this.dataGridView1.RowHeadersWidth = 62;
+            this.dataGridView1.RowTemplate.Height = 28;
+            this.dataGridView1.Size = new System.Drawing.Size(456, 201);
+            this.dataGridView1.TabIndex = 8;
+            // 
+            // btn_UpdateProduct
+            // 
+            this.btn_UpdateProduct.Location = new System.Drawing.Point(12, 12);
+            this.btn_UpdateProduct.Name = "btn_UpdateProduct";
+            this.btn_UpdateProduct.Size = new System.Drawing.Size(105, 41);
+            this.btn_UpdateProduct.TabIndex = 9;
+            this.btn_UpdateProduct.Text = "Actualizar";
+            this.btn_UpdateProduct.UseVisualStyleBackColor = true;
+            // 
             // ftm_Formulario
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(9F, 20F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
-            this.ClientSize = new System.Drawing.Size(501, 450);
+            this.ClientSize = new System.Drawing.Size(530, 626);
+            this.Controls.Add(this.btn_UpdateProduct);
+            this.Controls.Add(this.dataGridView1);
             this.Controls.Add(this.txt_Cantidad);
             this.Controls.Add(this.txt_Precio);
             this.Controls.Add(this.txt_Codigo);
@@ -120,6 +144,7 @@
             this.Controls.Add(this.lbl_Codigo);
             this.Controls.Add(this.lbl_Producto);
             this.Name = "ftm_Formulario";
+            ((System.ComponentModel.ISupportInitialize)(this.dataGridView1)).EndInit();
             this.ResumeLayout(false);
             this.PerformLayout();
 
@@ -135,5 +160,7 @@
         private System.Windows.Forms.TextBox txt_Codigo;
         private System.Windows.Forms.TextBox txt_Precio;
         private System.Windows.Forms.TextBox txt_Cantidad;
+        private System.Windows.Forms.DataGridView dataGridView1;
+        private System.Windows.Forms.Button btn_UpdateProduct;
     }
 }

@@ -1,4 +1,5 @@
 ﻿using MaquinaExpendedora.Datos;
+using MaquinaExpendedora.Models;
 using System;
 using System.Collections.Generic;
 using System.ComponentModel;
@@ -8,6 +9,7 @@ using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
 using System.Windows.Forms;
+using static System.Windows.Forms.VisualStyles.VisualStyleElement;
 
 namespace MaquinaExpendedora
 {
@@ -16,10 +18,8 @@ namespace MaquinaExpendedora
         public ftm_MaquinaExpendedora()
         {
             InitializeComponent();
+            MaquinaEntities db = new MaquinaEntities();
         }
-        int codigo = 0;
-        decimal Precio = 0;
-        int Cantidad = 0;
 
         private void btn_0_Click(object sender, EventArgs e)
         {
