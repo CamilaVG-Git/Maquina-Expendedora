@@ -74,7 +74,7 @@
             this.btn_Acept = new System.Windows.Forms.Button();
             this.btn_0 = new System.Windows.Forms.Button();
             this.btn_Delete = new System.Windows.Forms.Button();
-            this.textBox1 = new System.Windows.Forms.TextBox();
+            this.txt_info = new System.Windows.Forms.TextBox();
             this.pictureBox17 = new System.Windows.Forms.PictureBox();
             this.lbl_NombreProducto = new System.Windows.Forms.Label();
             this.btn_Procesando = new System.Windows.Forms.Label();
@@ -442,6 +442,7 @@
             this.btn_7.TabIndex = 0;
             this.btn_7.Text = "7";
             this.btn_7.UseVisualStyleBackColor = false;
+            this.btn_7.Click += new System.EventHandler(this.btn_7_Click);
             // 
             // flowLayoutPanel1
             // 
@@ -473,6 +474,7 @@
             this.btn_8.TabIndex = 1;
             this.btn_8.Text = "8";
             this.btn_8.UseVisualStyleBackColor = false;
+            this.btn_8.Click += new System.EventHandler(this.btn_8_Click);
             // 
             // btn_9
             // 
@@ -484,6 +486,7 @@
             this.btn_9.TabIndex = 2;
             this.btn_9.Text = "9";
             this.btn_9.UseVisualStyleBackColor = false;
+            this.btn_9.Click += new System.EventHandler(this.btn_9_Click);
             // 
             // btn_4
             // 
@@ -495,6 +498,7 @@
             this.btn_4.TabIndex = 3;
             this.btn_4.Text = "4";
             this.btn_4.UseVisualStyleBackColor = false;
+            this.btn_4.Click += new System.EventHandler(this.btn_4_Click);
             // 
             // btn_5
             // 
@@ -506,6 +510,7 @@
             this.btn_5.TabIndex = 4;
             this.btn_5.Text = "5";
             this.btn_5.UseVisualStyleBackColor = false;
+            this.btn_5.Click += new System.EventHandler(this.btn_5_Click);
             // 
             // btn_6
             // 
@@ -517,6 +522,7 @@
             this.btn_6.TabIndex = 5;
             this.btn_6.Text = "6";
             this.btn_6.UseVisualStyleBackColor = false;
+            this.btn_6.Click += new System.EventHandler(this.btn_6_Click);
             // 
             // btn_1
             // 
@@ -528,6 +534,7 @@
             this.btn_1.TabIndex = 6;
             this.btn_1.Text = "1";
             this.btn_1.UseVisualStyleBackColor = false;
+            this.btn_1.Click += new System.EventHandler(this.btn_1_Click);
             // 
             // btn_2
             // 
@@ -539,6 +546,7 @@
             this.btn_2.TabIndex = 7;
             this.btn_2.Text = "2";
             this.btn_2.UseVisualStyleBackColor = false;
+            this.btn_2.Click += new System.EventHandler(this.btn_2_Click);
             // 
             // btn_3
             // 
@@ -550,6 +558,7 @@
             this.btn_3.TabIndex = 8;
             this.btn_3.Text = "3";
             this.btn_3.UseVisualStyleBackColor = false;
+            this.btn_3.Click += new System.EventHandler(this.btn_3_Click);
             // 
             // btn_Acept
             // 
@@ -572,6 +581,7 @@
             this.btn_0.TabIndex = 10;
             this.btn_0.Text = "0";
             this.btn_0.UseVisualStyleBackColor = false;
+            this.btn_0.Click += new System.EventHandler(this.btn_0_Click);
             // 
             // btn_Delete
             // 
@@ -583,14 +593,15 @@
             this.btn_Delete.TabIndex = 11;
             this.btn_Delete.Text = "x";
             this.btn_Delete.UseVisualStyleBackColor = false;
+            this.btn_Delete.Click += new System.EventHandler(this.btn_Delete_Click);
             // 
-            // textBox1
+            // txt_info
             // 
-            this.textBox1.Location = new System.Drawing.Point(556, 257);
-            this.textBox1.Multiline = true;
-            this.textBox1.Name = "textBox1";
-            this.textBox1.Size = new System.Drawing.Size(245, 55);
-            this.textBox1.TabIndex = 18;
+            this.txt_info.Location = new System.Drawing.Point(556, 257);
+            this.txt_info.Multiline = true;
+            this.txt_info.Name = "txt_info";
+            this.txt_info.Size = new System.Drawing.Size(245, 55);
+            this.txt_info.TabIndex = 18;
             // 
             // pictureBox17
             // 
@@ -637,6 +648,7 @@
             this.btn_Actualizar.TabIndex = 23;
             this.btn_Actualizar.Text = "Actualizar";
             this.btn_Actualizar.UseVisualStyleBackColor = false;
+            this.btn_Actualizar.Click += new System.EventHandler(this.btn_Actualizar_Click);
             // 
             // ftm_MaquinaExpendedora
             // 
@@ -649,7 +661,7 @@
             this.Controls.Add(this.btn_Procesando);
             this.Controls.Add(this.lbl_NombreProducto);
             this.Controls.Add(this.pictureBox17);
-            this.Controls.Add(this.textBox1);
+            this.Controls.Add(this.txt_info);
             this.Controls.Add(this.pbx_Estado);
             this.Controls.Add(this.pictureBox13);
             this.Controls.Add(this.pictureBox14);
@@ -726,7 +738,7 @@
         private System.Windows.Forms.Button btn_Acept;
         private System.Windows.Forms.Button btn_0;
         private System.Windows.Forms.Button btn_Delete;
-        private System.Windows.Forms.TextBox textBox1;
+        private System.Windows.Forms.TextBox txt_info;
         private System.Windows.Forms.PictureBox pictureBox17;
         private System.Windows.Forms.Label lbl_NombreProducto;
         private System.Windows.Forms.Label btn_Procesando;

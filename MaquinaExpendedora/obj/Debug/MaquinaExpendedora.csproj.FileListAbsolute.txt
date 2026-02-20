@@ -1,0 +1,17 @@
+C:\Users\User\Documents\Codigos2.0\MaquinaExpendedora\MaquinaExpendedora\bin\Debug\MaquinaExpendedora.exe.config
+C:\Users\User\Documents\Codigos2.0\MaquinaExpendedora\MaquinaExpendedora\bin\Debug\MaquinaExpendedora.exe
+C:\Users\User\Documents\Codigos2.0\MaquinaExpendedora\MaquinaExpendedora\bin\Debug\MaquinaExpendedora.pdb
+C:\Users\User\Documents\Codigos2.0\MaquinaExpendedora\MaquinaExpendedora\bin\Debug\EntityFramework.dll
+C:\Users\User\Documents\Codigos2.0\MaquinaExpendedora\MaquinaExpendedora\bin\Debug\EntityFramework.SqlServer.dll
+C:\Users\User\Documents\Codigos2.0\MaquinaExpendedora\MaquinaExpendedora\bin\Debug\EntityFramework.xml
+C:\Users\User\Documents\Codigos2.0\MaquinaExpendedora\MaquinaExpendedora\bin\Debug\EntityFramework.SqlServer.xml
+C:\Users\User\Documents\Codigos2.0\MaquinaExpendedora\MaquinaExpendedora\obj\Debug\MaquinaExpendedora.csproj.AssemblyReference.cache
+C:\Users\User\Documents\Codigos2.0\MaquinaExpendedora\MaquinaExpendedora\obj\Debug\MaquinaExpendedora.Datos.ftm_Formulario.resources
+C:\Users\User\Documents\Codigos2.0\MaquinaExpendedora\MaquinaExpendedora\obj\Debug\MaquinaExpendedora.ftm_MaquinaExpendedora.resources
+C:\Users\User\Documents\Codigos2.0\MaquinaExpendedora\MaquinaExpendedora\obj\Debug\MaquinaExpendedora.Properties.Resources.resources
+C:\Users\User\Documents\Codigos2.0\MaquinaExpendedora\MaquinaExpendedora\obj\Debug\MaquinaExpendedora.csproj.GenerateResource.cache
+C:\Users\User\Documents\Codigos2.0\MaquinaExpendedora\MaquinaExpendedora\obj\Debug\MaquinaExpendedora.csproj.CoreCompileInputs.cache
+C:\Users\User\Documents\Codigos2.0\MaquinaExpendedora\MaquinaExpendedora\obj\Debug\MaquinaE.4C18ECD2.Up2Date
+C:\Users\User\Documents\Codigos2.0\MaquinaExpendedora\MaquinaExpendedora\obj\Debug\MaquinaExpendedora.exe
+C:\Users\User\Documents\Codigos2.0\MaquinaExpendedora\MaquinaExpendedora\obj\Debug\MaquinaExpendedora.pdb
+C:\Users\User\Documents\Codigos2.0\MaquinaExpendedora\MaquinaExpendedora\obj\Debug\MaquinaExpendedora.exe.config
