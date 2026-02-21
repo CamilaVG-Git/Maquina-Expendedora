@@ -118,6 +118,7 @@
             this.dataGridView1.RowTemplate.Height = 28;
             this.dataGridView1.Size = new System.Drawing.Size(456, 201);
             this.dataGridView1.TabIndex = 8;
+            this.dataGridView1.CellContentClick += new System.Windows.Forms.DataGridViewCellEventHandler(this.dataGridView1_CellContentClick);
             // 
             // btn_UpdateProduct
             // 
@@ -127,6 +128,7 @@
             this.btn_UpdateProduct.TabIndex = 9;
             this.btn_UpdateProduct.Text = "Actualizar";
             this.btn_UpdateProduct.UseVisualStyleBackColor = true;
+            this.btn_UpdateProduct.Click += new System.EventHandler(this.btn_UpdateProduct_Click);
             // 
             // ftm_Formulario
             // 
@@ -144,6 +146,7 @@
             this.Controls.Add(this.lbl_Codigo);
             this.Controls.Add(this.lbl_Producto);
             this.Name = "ftm_Formulario";
+            this.Load += new System.EventHandler(this.ftm_Formulario_Load);
             ((System.ComponentModel.ISupportInitialize)(this.dataGridView1)).EndInit();
             this.ResumeLayout(false);
             this.PerformLayout();
