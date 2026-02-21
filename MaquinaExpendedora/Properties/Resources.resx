@@ -121,7 +121,52 @@
   <data name="Agotado" type="System.Resources.ResXFileRef, System.Windows.Forms">
     <value>..\Resources\Red_Red.svg.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
   </data>
+  <data name="Agua" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\agua.jpg;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="casabito" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\casabito.jfif;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="chocorica" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\chocorica.jfif;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="Cocacola" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\cocacola.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
   <data name="Disponible" type="System.Resources.ResXFileRef, System.Windows.Forms">
     <value>..\Resources\ss-288.jpg;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="Doritos" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\doritos.jpg;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="gatorade" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\gatorade.jfif;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="Kisses" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\kisses.jpg;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="kitkat" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\kit kat.jpg;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="lays" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\lays.jpg;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="milka" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\milka.jpg;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="mym" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\mym.jfif;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="pañuelo" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\pañuelo.jpg;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="Princesa" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\Galletas-Club-Crackers-Princesa_-306-g-_9-uds_-Front.jpg;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="Santal" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\manzana.jfif;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="sopa" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\sopa.jpg;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
   </data>
 </root>

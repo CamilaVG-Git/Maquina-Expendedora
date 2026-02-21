@@ -28,6 +28,7 @@
         /// </summary>
         private void InitializeComponent()
         {
+            this.components = new System.ComponentModel.Container();
             System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(ftm_MaquinaExpendedora));
             this.pictureBox1 = new System.Windows.Forms.PictureBox();
             this.pictureBox2 = new System.Windows.Forms.PictureBox();
@@ -75,11 +76,13 @@
             this.btn_0 = new System.Windows.Forms.Button();
             this.btn_Delete = new System.Windows.Forms.Button();
             this.txt_info = new System.Windows.Forms.TextBox();
-            this.pictureBox17 = new System.Windows.Forms.PictureBox();
+            this.pxt_ImagenProducto = new System.Windows.Forms.PictureBox();
             this.lbl_NombreProducto = new System.Windows.Forms.Label();
-            this.btn_Procesando = new System.Windows.Forms.Label();
+            this.lbl_Procesando = new System.Windows.Forms.Label();
             this.progressBar1 = new System.Windows.Forms.ProgressBar();
             this.btn_Actualizar = new System.Windows.Forms.Button();
+            this.btn_Cancelar = new System.Windows.Forms.Button();
+            this.timer1 = new System.Windows.Forms.Timer(this.components);
             ((System.ComponentModel.ISupportInitialize)(this.pictureBox1)).BeginInit();
             ((System.ComponentModel.ISupportInitialize)(this.pictureBox2)).BeginInit();
             ((System.ComponentModel.ISupportInitialize)(this.pictureBox3)).BeginInit();
@@ -98,7 +101,7 @@
             ((System.ComponentModel.ISupportInitialize)(this.pbx_Estado)).BeginInit();
             this.panel1.SuspendLayout();
             this.flowLayoutPanel1.SuspendLayout();
-            ((System.ComponentModel.ISupportInitialize)(this.pictureBox17)).BeginInit();
+            ((System.ComponentModel.ISupportInitialize)(this.pxt_ImagenProducto)).BeginInit();
             this.SuspendLayout();
             // 
             // pictureBox1
@@ -570,6 +573,7 @@
             this.btn_Acept.TabIndex = 9;
             this.btn_Acept.Text = "←";
             this.btn_Acept.UseVisualStyleBackColor = false;
+            this.btn_Acept.Click += new System.EventHandler(this.btn_Acept_Click);
             // 
             // btn_0
             // 
@@ -603,34 +607,32 @@
             this.txt_info.Size = new System.Drawing.Size(245, 55);
             this.txt_info.TabIndex = 18;
             // 
-            // pictureBox17
+            // pxt_ImagenProducto
             // 
-            this.pictureBox17.BackColor = System.Drawing.SystemColors.HighlightText;
-            this.pictureBox17.Location = new System.Drawing.Point(563, 12);
-            this.pictureBox17.Name = "pictureBox17";
-            this.pictureBox17.Size = new System.Drawing.Size(221, 161);
-            this.pictureBox17.TabIndex = 19;
-            this.pictureBox17.TabStop = false;
+            this.pxt_ImagenProducto.BackColor = System.Drawing.SystemColors.HighlightText;
+            this.pxt_ImagenProducto.Location = new System.Drawing.Point(563, 12);
+            this.pxt_ImagenProducto.Name = "pxt_ImagenProducto";
+            this.pxt_ImagenProducto.Size = new System.Drawing.Size(221, 161);
+            this.pxt_ImagenProducto.TabIndex = 19;
+            this.pxt_ImagenProducto.TabStop = false;
             // 
             // lbl_NombreProducto
             // 
             this.lbl_NombreProducto.AutoSize = true;
             this.lbl_NombreProducto.Font = new System.Drawing.Font("Microsoft Sans Serif", 8F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.lbl_NombreProducto.Location = new System.Drawing.Point(653, 186);
+            this.lbl_NombreProducto.Location = new System.Drawing.Point(599, 177);
             this.lbl_NombreProducto.Name = "lbl_NombreProducto";
-            this.lbl_NombreProducto.Size = new System.Drawing.Size(57, 20);
+            this.lbl_NombreProducto.Size = new System.Drawing.Size(0, 20);
             this.lbl_NombreProducto.TabIndex = 20;
-            this.lbl_NombreProducto.Text = "label1";
             // 
-            // btn_Procesando
+            // lbl_Procesando
             // 
-            this.btn_Procesando.AutoSize = true;
-            this.btn_Procesando.Font = new System.Drawing.Font("Microsoft Sans Serif", 8F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.btn_Procesando.Location = new System.Drawing.Point(653, 223);
-            this.btn_Procesando.Name = "btn_Procesando";
-            this.btn_Procesando.Size = new System.Drawing.Size(57, 20);
-            this.btn_Procesando.TabIndex = 21;
-            this.btn_Procesando.Text = "label2";
+            this.lbl_Procesando.AutoSize = true;
+            this.lbl_Procesando.Font = new System.Drawing.Font("Microsoft Sans Serif", 8F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.lbl_Procesando.Location = new System.Drawing.Point(467, 224);
+            this.lbl_Procesando.Name = "lbl_Procesando";
+            this.lbl_Procesando.Size = new System.Drawing.Size(0, 20);
+            this.lbl_Procesando.TabIndex = 21;
             // 
             // progressBar1
             // 
@@ -650,17 +652,33 @@
             this.btn_Actualizar.UseVisualStyleBackColor = false;
             this.btn_Actualizar.Click += new System.EventHandler(this.btn_Actualizar_Click);
             // 
+            // btn_Cancelar
+            // 
+            this.btn_Cancelar.Location = new System.Drawing.Point(459, 565);
+            this.btn_Cancelar.Name = "btn_Cancelar";
+            this.btn_Cancelar.Size = new System.Drawing.Size(99, 29);
+            this.btn_Cancelar.TabIndex = 24;
+            this.btn_Cancelar.Text = "Cancelar";
+            this.btn_Cancelar.UseVisualStyleBackColor = true;
+            this.btn_Cancelar.Click += new System.EventHandler(this.btn_Cancelar_Click);
+            // 
+            // timer1
+            // 
+            this.timer1.Interval = 50;
+            this.timer1.Tick += new System.EventHandler(this.timer1_Tick);
+            // 
             // ftm_MaquinaExpendedora
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(9F, 20F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
             this.BackColor = System.Drawing.SystemColors.InactiveCaption;
             this.ClientSize = new System.Drawing.Size(835, 680);
+            this.Controls.Add(this.btn_Cancelar);
             this.Controls.Add(this.btn_Actualizar);
             this.Controls.Add(this.progressBar1);
-            this.Controls.Add(this.btn_Procesando);
+            this.Controls.Add(this.lbl_Procesando);
             this.Controls.Add(this.lbl_NombreProducto);
-            this.Controls.Add(this.pictureBox17);
+            this.Controls.Add(this.pxt_ImagenProducto);
             this.Controls.Add(this.txt_info);
             this.Controls.Add(this.pbx_Estado);
             this.Controls.Add(this.pictureBox13);
@@ -700,7 +718,7 @@
             this.panel1.ResumeLayout(false);
             this.panel1.PerformLayout();
             this.flowLayoutPanel1.ResumeLayout(false);
-            ((System.ComponentModel.ISupportInitialize)(this.pictureBox17)).EndInit();
+            ((System.ComponentModel.ISupportInitialize)(this.pxt_ImagenProducto)).EndInit();
             this.ResumeLayout(false);
             this.PerformLayout();
 
@@ -739,9 +757,9 @@
         private System.Windows.Forms.Button btn_0;
         private System.Windows.Forms.Button btn_Delete;
         private System.Windows.Forms.TextBox txt_info;
-        private System.Windows.Forms.PictureBox pictureBox17;
+        private System.Windows.Forms.PictureBox pxt_ImagenProducto;
         private System.Windows.Forms.Label lbl_NombreProducto;
-        private System.Windows.Forms.Label btn_Procesando;
+        private System.Windows.Forms.Label lbl_Procesando;
         private System.Windows.Forms.ProgressBar progressBar1;
         private System.Windows.Forms.Label label6;
         private System.Windows.Forms.Label label5;
@@ -759,6 +777,8 @@
         private System.Windows.Forms.Label label8;
         private System.Windows.Forms.Label label7;
         private System.Windows.Forms.Button btn_Actualizar;
+        private System.Windows.Forms.Button btn_Cancelar;
+        private System.Windows.Forms.Timer timer1;
     }
 }
 
